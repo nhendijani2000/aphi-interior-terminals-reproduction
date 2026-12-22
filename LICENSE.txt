@@ -1,0 +1,51 @@
+==========================================================================================
+Reproduction package: Interior Terminals in A-Phi Formulations - licence terms
+==========================================================================================
+
+Copyright (c) 2026 Nastaran Hendijani and Reza Gholami. All rights reserved, except as
+stated below.
+
+This package has three parts with different terms.
+
+1. The executables (bin\solve_mesh.exe and bin\partial_bar.exe)
+
+   The executables are proprietary. You may download, install and run them free of charge,
+   for non-commercial research, teaching and peer review, and only to run the cases in this
+   package or to check the results of the paper named in README.txt.
+
+   You may not:
+   - redistribute, sublicense, sell, rent or publish the executables, alone or as part of
+     another product or service;
+   - use them, or results produced with them, for any commercial purpose;
+   - modify them, or reverse engineer, decompile or disassemble them, except where applicable
+     law expressly permits this despite this restriction.
+
+   The authors keep all rights in the executables and in the software they are built from.
+   This permission ends automatically if you break these terms; you must then delete every
+   copy. For any other use, contact the corresponding author.
+
+2. The case files (cases\, fasthenry\, README.txt and README.pdf)
+
+   The input files, meshes, reference logs, batch files and documentation are licensed under
+   the Creative Commons Attribution 4.0 International licence (CC BY 4.0,
+   https://creativecommons.org/licenses/by/4.0/). You may reuse them with any solver,
+   provided you cite the paper named in README.txt.
+
+3. Third-party components (licenses\)
+
+   The executables include, or are distributed with, components of other authors. Each is
+   covered by its own licence, whose text is in licenses\, and nothing in this file limits
+   the rights those licences give you:
+   - MUMPS 5.9.1 (CeCILL-C), statically linked and unmodified. Its source code is available
+     from its authors at https://mumps-solver.org. MUMPS_CMake_build_LICENSE.txt covers the
+     CMake build scripts used to compile it.
+   - METIS and GKlib (Apache License 2.0), statically linked and unmodified.
+   - Intel oneAPI Math Kernel Library and Intel compiler runtime libraries (the DLLs in bin\),
+     redistributed under Intel's licence and third-party notices.
+
+No warranty
+
+THE PACKAGE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING
+THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. IN NO
+EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM, OUT
+OF OR IN CONNECTION WITH THE PACKAGE OR ITS USE.
