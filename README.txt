@@ -7,10 +7,10 @@ This repository distributes the reproduction package of
     Multiscale and Multiphysics Computational Techniques
     (revised manuscript JMMCT-2026-10-0137).
 
-The package is a file of release v1.1 (see "Releases" on this page):
+The package is a file of release v1.2 (see "Releases" on this page):
 
-    A-Phi_interior_terminals_reproduction_v1.1.zip   (1.32 GB)
-    https://github.com/nhendijani2000/aphi-interior-terminals-reproduction/releases/tag/v1.1
+    A-Phi_interior_terminals_reproduction_v1.2.zip   (1.32 GB)
+    https://github.com/nhendijani2000/aphi-interior-terminals-reproduction/releases/tag/v1.2
 
 It contains the A-Φ finite-element solver as Windows executables, the input
 file of every run, the meshes the results were computed on and the reference
@@ -23,7 +23,7 @@ USE
 
 1. Download the zip from the release and check it against SHA256SUMS.txt:
 
-       certutil -hashfile A-Phi_interior_terminals_reproduction_v1.1.zip SHA256
+       certutil -hashfile A-Phi_interior_terminals_reproduction_v1.2.zip SHA256
 
 2. Unzip it and open README.txt or README.pdf in reproduction_package\.
 
